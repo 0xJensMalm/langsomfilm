@@ -1,21 +1,6 @@
 {
   "films": [
     {
-      "title": "Tingenes tilstand",
-      "director": "",
-      "year": "",
-      "duration": "",
-      "lang": "Norsk",
-      "lang_en": "Norwegian",
-      "regi": "",
-      "manus": "",
-      "cast": "",
-      "synopsis": "En originalserie fra NRK.",
-      "synopsis_en": "An original series from NRK.",
-      "poster": "assets/tingenes.jpg",
-      "stills": []
-    },
-    {
       "title": "Bebudelsen",
       "director": "Anja Petkovic",
       "year": "",
