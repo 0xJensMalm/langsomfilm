@@ -61,21 +61,6 @@
       "stills": []
     },
     {
-      "title": "Geir",
-      "director": "Adrian Axel",
-      "year": "2028",
-      "duration": "14",
-      "lang": "",
-      "lang_en": "",
-      "regi": "Adrian Axel",
-      "manus": "Adrian Axel",
-      "cast": "",
-      "synopsis": "I utvikling",
-      "synopsis_en": "",
-      "poster": "assets/uploads/geir-plakat-ff46202c.webp",
-      "stills": []
-    },
-    {
       "title": "Det er bare en bart",
       "director": "",
       "year": "",
@@ -88,6 +73,21 @@
       "synopsis": "",
       "synopsis_en": "",
       "poster": "assets/uploads/det-er-bare-en-bart-plakat-f2780d16.webp",
+      "stills": []
+    },
+    {
+      "title": "Geir",
+      "director": "Adrian Axel",
+      "year": "2028",
+      "duration": "14",
+      "lang": "",
+      "lang_en": "",
+      "regi": "Adrian Axel",
+      "manus": "Adrian Axel",
+      "cast": "",
+      "synopsis": "I utvikling",
+      "synopsis_en": "",
+      "poster": "assets/uploads/geir-plakat-ff46202c.webp",
       "stills": []
     }
   ]
