@@ -46,21 +46,6 @@
       "stills": []
     },
     {
-      "title": "Geir",
-      "director": "Adrian Axel",
-      "year": "2028",
-      "duration": "14",
-      "lang": "",
-      "lang_en": "",
-      "regi": "Adrian Axel",
-      "manus": "Adrian Axel",
-      "cast": "",
-      "synopsis": "I utvikling",
-      "synopsis_en": "",
-      "poster": "assets/uploads/geir-plakat-ff46202c.webp",
-      "stills": []
-    },
-    {
       "title": "En som het Jan",
       "director": "",
       "year": "",
@@ -73,6 +58,21 @@
       "synopsis": "",
       "synopsis_en": "",
       "poster": "assets/uploads/en-som-het-jan-plakat-a0f0d62e.webp",
+      "stills": []
+    },
+    {
+      "title": "Geir",
+      "director": "Adrian Axel",
+      "year": "2028",
+      "duration": "14",
+      "lang": "",
+      "lang_en": "",
+      "regi": "Adrian Axel",
+      "manus": "Adrian Axel",
+      "cast": "",
+      "synopsis": "I utvikling",
+      "synopsis_en": "",
+      "poster": "assets/uploads/geir-plakat-ff46202c.webp",
       "stills": []
     }
   ]
